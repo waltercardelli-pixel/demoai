@@ -1,0 +1,1 @@
+echo 'pgrep -x tailscaled >/dev/null || sudo setsid -f tailscaled --tun=userspace-networking >/dev/null 2>&1' >> ~/.bashrc
